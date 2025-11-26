@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio-2</title>
+    <link rel="stylesheet" href="./assets/css/style-2.css">
+</head>
+<body>
+    <h2>Puedes llevar hasta 10 sticker de gatitos</h2>
+    <div class="contenedor">
+        <div>
+            <img src="https://i.pinimg.com/474x/d3/34/17/d3341781a21273ee20cc795d1900c69a.jpg" alt="sticker1">
+            <input id="sticker-1" type="number">
+        </div>
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQwlRBun6kP96x4AqVd55pEs4ad-k2et0M1LsON4FuAFsS1kWrDxW6DfCJ0Qaxjp0VhXI&usqp=CAU" alt="sticker2">
+            <input id="sticker-2" type="number">
+        </div>
+        <div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSME6UQjK25EdotMGk7k8jlxByWr8cIL0EN2_9aEkIiV9AFzl5GLiqpFnCUP1ssijkB3VA&usqp=CAU" alt="sticker3">
+            <input id="sticker-3" type="number">
+        </div>
+    </div>
+
+    <p id="totalStickers"></p>
+    <div class="contenedor2">
+        <button onclick="
+            Suma = Number(document.querySelector('#sticker-1').value) + Number(document.querySelector('#sticker-2').value)+ Number(document.querySelector('#sticker-3').value);
+            if(Suma <= 10){
+                verificar = document.querySelector('#totalStickers');
+                verificar.innerHTML = 'Llevas ' + Suma + ' stickers';
+            }else{
+                verificar = document.querySelector('#totalStickers');
+                verificar.innerHTML = 'Llevas demasiados stickers';   
+            }
+        "><h3>Verificar</h3></button>
+    </div>
+    
+</body>
+</html>
